@@ -50,10 +50,17 @@ La cobertura global supera el mínimo de 80% solicitado en el taller. Los paquet
 
 Agregar aquí las capturas de:
 
-1. La salida de `mvn clean verify` con `BUILD SUCCESS`.
-2. El reporte `jacoco-merged` con 90% de cobertura.
-3. La matriz de pruebas.
-4. Una solicitud o prueba HTTP al endpoint `/register`.
+### Ejecución final
+
+<img width="1812" height="881" alt="image" src="https://github.com/user-attachments/assets/1f1fa4c6-9fa2-47f0-b769-bc100759ff58" />
+
+
+### Cobertura combinada
+
+<img width="1918" height="331" alt="image" src="https://github.com/user-attachments/assets/38494c0f-6216-4816-b3f4-8c063eb70042" />
+
+
+### Prueba de sistema HTTP
 
 ## Observación sobre Testcontainers
 
