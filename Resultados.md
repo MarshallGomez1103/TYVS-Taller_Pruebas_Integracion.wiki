@@ -62,6 +62,9 @@ Agregar aquí las capturas de:
 
 ### Prueba de sistema HTTP
 
+<img width="1004" height="267" alt="image" src="https://github.com/user-attachments/assets/781b807b-fe1f-47f3-b657-1d2c9aff5df2" />
+
+
 ## Observación sobre Testcontainers
 
 Las pruebas contra PostgreSQL están implementadas y Maven las detecta. Para ejecutarlas se requiere que Docker esté activo y accesible desde el sistema.
