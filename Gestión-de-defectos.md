@@ -39,3 +39,7 @@ El proyecto volvió a finalizar con `BUILD SUCCESS`.
 ## Importancia
 
 Este defecto muestra que una prueba de integración no solo verifica el resultado del caso de uso. También permite detectar errores en el mapeo entre SQL, `ResultSet` y los objetos de infraestructura.
+
+## Evidencia de la reproducción
+
+<img width="1811" height="633" alt="image" src="https://github.com/user-attachments/assets/a2ad01d7-2424-4b65-b67f-486219fc6403" />
